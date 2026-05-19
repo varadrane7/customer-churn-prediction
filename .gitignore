@@ -14,8 +14,6 @@ build/
 reports/figures/*.html
 *.pkl
 *.joblib
-
-# Ignore claude and docs
 .claude/
 CLAUDE.md
 docs/

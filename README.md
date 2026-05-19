@@ -2,7 +2,7 @@
 
 End-to-end ML pipeline predicting customer churn on the Extended IBM Telco dataset (~33 columns). Covers EDA, feature engineering, model comparison, SHAP explainability, and an interactive Streamlit dashboard.
 
-> **Dataset Credit:** The Extended IBM Telco Customer Churn dataset used in this project is sourced from [Kaggle](https://www.kaggle.com/).
+> **Dataset Credit:** The Extended IBM Telco Customer Churn dataset used in this project is sourced from [Kaggle](https://www.kaggle.com/datasets/yeanzc/telco-customer-churn-ibm-dataset).
 
 ## Architecture
 
