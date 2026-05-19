@@ -1,0 +1,21 @@
+data/processed/
+models/
+__pycache__/
+.venv/
+venv/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ipynb_checkpoints/
+reports/figures/*.html
+*.pkl
+*.joblib
+
+# Ignore claude and docs
+.claude/
+CLAUDE.md
+docs/
